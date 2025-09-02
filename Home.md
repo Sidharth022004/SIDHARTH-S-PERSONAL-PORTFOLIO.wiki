@@ -103,6 +103,3 @@ Future enhancements might include:
 
 This project is open source. You’re free to fork and adapt it for personal use.
 
----
-
-⚡ This wiki ensures anyone—whether you or contributors—can easily understand, run, and extend the project.
